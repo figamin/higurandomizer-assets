@@ -1,2 +1,2 @@
 # higurandomizer-assets
-Assets for higurandomizer
+This repo is purely used for higurandomizer to download the needed assets.
